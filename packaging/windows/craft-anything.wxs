@@ -5,7 +5,10 @@
 
     wix build craft-anything.wxs -arch x64 -ext WixToolset.UI.wixext -ext WixToolset.Util.wixext
       -culture en-US -loc craft-anything.en-us.wxl -d Version=1.2.3 -d DisplayVersion=1.2.3-rc.1
-      -d BinDir=... -d IconPath=... -d BannerBmp=... -d DialogBmp=... -d HasCli=1 -o out.msi
+      -d BinDir=... -d IconPath=... -d BannerBmp=... -d DialogBmp=... -d HasCli=1
+      -d DocsDir=... -o out.msi
+
+  DocsDir holds NOTICE and the licence texts; package.ps1 collects them.
 
   Per-machine install with a setup wizard that names the version: Welcome, install folder
   (Program Files\Craft Anything by default, remembered for upgrades), Ready, a progress page, and a
